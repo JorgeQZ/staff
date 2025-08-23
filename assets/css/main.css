@@ -1,4 +1,576 @@
-/* CSS principal del tema CGRYA */
-body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-.site-header, .site-footer { background: #222; color: #fff; padding: 1em; }
-.site-main { padding: 2em; }
+@font-face {
+  font-family: "MAZEGIN";
+  src: url("../fonts/MAZEGINRegular.eot");
+  src: url("../fonts/MAZEGINRegular.eot?#iefix") format("embedded-opentype"), url("../fonts/MAZEGINRegular.woff2") format("woff2"), url("../fonts/MAZEGINRegular.woff") format("woff"), url("../fonts/MAZEGINRegular.ttf") format("truetype"), url("../fonts/MAZEGINRegular.svg#MAZEGINRegular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/** FONT Public SANs*/
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-BoldItalic.eot");
+  src: url("../fonts/PublicSans-BoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-BoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-BoldItalic.woff") format("woff"), url("../fonts/PublicSans-BoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-BoldItalic.svg#PublicSans-BoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-BlackItalic.eot");
+  src: url("../fonts/PublicSans-BlackItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-BlackItalic.woff2") format("woff2"), url("../fonts/PublicSans-BlackItalic.woff") format("woff"), url("../fonts/PublicSans-BlackItalic.ttf") format("truetype"), url("../fonts/PublicSans-BlackItalic.svg#PublicSans-BlackItalic") format("svg");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Bold.eot");
+  src: url("../fonts/PublicSans-Bold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Bold.woff2") format("woff2"), url("../fonts/PublicSans-Bold.woff") format("woff"), url("../fonts/PublicSans-Bold.ttf") format("truetype"), url("../fonts/PublicSans-Bold.svg#PublicSans-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Black.eot");
+  src: url("../fonts/PublicSans-Black.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Black.woff2") format("woff2"), url("../fonts/PublicSans-Black.woff") format("woff"), url("../fonts/PublicSans-Black.ttf") format("truetype"), url("../fonts/PublicSans-Black.svg#PublicSans-Black") format("svg");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Thin.eot");
+  src: url("../fonts/PublicSans-Thin.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Thin.woff2") format("woff2"), url("../fonts/PublicSans-Thin.woff") format("woff"), url("../fonts/PublicSans-Thin.ttf") format("truetype"), url("../fonts/PublicSans-Thin.svg#PublicSans-Thin") format("svg");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ThinItalic.eot");
+  src: url("../fonts/PublicSans-ThinItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ThinItalic.woff2") format("woff2"), url("../fonts/PublicSans-ThinItalic.woff") format("woff"), url("../fonts/PublicSans-ThinItalic.ttf") format("truetype"), url("../fonts/PublicSans-ThinItalic.svg#PublicSans-ThinItalic") format("svg");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Regular.eot");
+  src: url("../fonts/PublicSans-Regular.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Regular.woff2") format("woff2"), url("../fonts/PublicSans-Regular.woff") format("woff"), url("../fonts/PublicSans-Regular.ttf") format("truetype"), url("../fonts/PublicSans-Regular.svg#PublicSans-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Italic.eot");
+  src: url("../fonts/PublicSans-Italic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Italic.woff2") format("woff2"), url("../fonts/PublicSans-Italic.woff") format("woff"), url("../fonts/PublicSans-Italic.ttf") format("truetype"), url("../fonts/PublicSans-Italic.svg#PublicSans-Italic") format("svg");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraBoldItalic.eot");
+  src: url("../fonts/PublicSans-ExtraBoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraBoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-ExtraBoldItalic.woff") format("woff"), url("../fonts/PublicSans-ExtraBoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-ExtraBoldItalic.svg#PublicSans-ExtraBoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraLight.eot");
+  src: url("../fonts/PublicSans-ExtraLight.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraLight.woff2") format("woff2"), url("../fonts/PublicSans-ExtraLight.woff") format("woff"), url("../fonts/PublicSans-ExtraLight.ttf") format("truetype"), url("../fonts/PublicSans-ExtraLight.svg#PublicSans-ExtraLight") format("svg");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-MediumItalic.eot");
+  src: url("../fonts/PublicSans-MediumItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-MediumItalic.woff2") format("woff2"), url("../fonts/PublicSans-MediumItalic.woff") format("woff"), url("../fonts/PublicSans-MediumItalic.ttf") format("truetype"), url("../fonts/PublicSans-MediumItalic.svg#PublicSans-MediumItalic") format("svg");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-LightItalic.eot");
+  src: url("../fonts/PublicSans-LightItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-LightItalic.woff2") format("woff2"), url("../fonts/PublicSans-LightItalic.woff") format("woff"), url("../fonts/PublicSans-LightItalic.ttf") format("truetype"), url("../fonts/PublicSans-LightItalic.svg#PublicSans-LightItalic") format("svg");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Light.eot");
+  src: url("../fonts/PublicSans-Light.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Light.woff2") format("woff2"), url("../fonts/PublicSans-Light.woff") format("woff"), url("../fonts/PublicSans-Light.ttf") format("truetype"), url("../fonts/PublicSans-Light.svg#PublicSans-Light") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraBold.eot");
+  src: url("../fonts/PublicSans-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraBold.woff2") format("woff2"), url("../fonts/PublicSans-ExtraBold.woff") format("woff"), url("../fonts/PublicSans-ExtraBold.ttf") format("truetype"), url("../fonts/PublicSans-ExtraBold.svg#PublicSans-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-SemiBold.eot");
+  src: url("../fonts/PublicSans-SemiBold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-SemiBold.woff2") format("woff2"), url("../fonts/PublicSans-SemiBold.woff") format("woff"), url("../fonts/PublicSans-SemiBold.ttf") format("truetype"), url("../fonts/PublicSans-SemiBold.svg#PublicSans-SemiBold") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Medium.eot");
+  src: url("../fonts/PublicSans-Medium.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Medium.woff2") format("woff2"), url("../fonts/PublicSans-Medium.woff") format("woff"), url("../fonts/PublicSans-Medium.ttf") format("truetype"), url("../fonts/PublicSans-Medium.svg#PublicSans-Medium") format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-SemiBoldItalic.eot");
+  src: url("../fonts/PublicSans-SemiBoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-SemiBoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-SemiBoldItalic.woff") format("woff"), url("../fonts/PublicSans-SemiBoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-SemiBoldItalic.svg#PublicSans-SemiBoldItalic") format("svg");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraLightItalic.eot");
+  src: url("../fonts/PublicSans-ExtraLightItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraLightItalic.woff2") format("woff2"), url("../fonts/PublicSans-ExtraLightItalic.woff") format("woff"), url("../fonts/PublicSans-ExtraLightItalic.ttf") format("truetype"), url("../fonts/PublicSans-ExtraLightItalic.svg#PublicSans-ExtraLightItalic") format("svg");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+.site-header {
+  position: relative;
+  width: 100%;
+}
+.site-header .fix-header {
+  position: fixed;
+  width: 100%;
+  z-index: 100;
+}
+.site-header .fix-header .container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  color: #16273C;
+  min-height: 85px;
+  z-index: 10;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  width: 100%;
+  -webkit-transition: all 300ms;
+  transition: all 300ms;
+}
+@media screen and (max-width: 1024px) {
+  .site-header .fix-header .container {
+    padding: 10px 20px;
+  }
+}
+.site-header .fix-header .container .site-logo img {
+  max-height: 50px;
+  width: auto;
+  -webkit-transition: all 300ms;
+  transition: all 300ms;
+}
+.site-header .fix-header .container .site-logo .logo-default {
+  display: none;
+}
+.site-header .fix-header .container .site-logo .logo-white {
+  display: block;
+}
+.site-header .fix-header .container .main-navigation {
+  margin-left: auto;
+}
+@media screen and (max-width: 899px) {
+  .site-header .fix-header .container .main-navigation {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  .site-header .fix-header .container .main-navigation ul {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    padding: 30px;
+  }
+  .site-header .fix-header .container .main-navigation ul li {
+    padding: 10px;
+  }
+  .site-header .fix-header .container .main-navigation ul li a {
+    color: #16273C;
+  }
+}
+.site-header .fix-header .container .main-navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.site-header .fix-header .container .main-navigation ul li {
+  padding: 5px;
+  margin: 0 5px;
+}
+.site-header .fix-header .container .main-navigation ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  font-weight: 600;
+}
+.site-header .fix-header .container .main-navigation ul li a:hover {
+  text-decoration: underline;
+}
+.site-header .fix-header .container .agenda-boton {
+  text-align: center;
+  width: 100%;
+  max-width: 200px;
+}
+.site-header .fix-header .container .agenda-boton a {
+  background: #16273C;
+  text-decoration: none;
+  border-radius: 15px;
+  text-transform: capitalize;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  width: 100%;
+  color: #fff;
+  padding: 15px 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.site-header .fix-header .container .agenda-boton a:hover {
+  background-color: rgb(35.6829268293, 63.256097561, 97.3170731707);
+  color: #fff;
+}
+.site-header .fix-header .container .burguer {
+  cursor: pointer;
+  top: 20px;
+  right: 20px;
+  width: 30px;
+  height: 30px;
+}
+@media screen and (min-width: 900px) {
+  .site-header .fix-header .container .burguer {
+    display: none;
+  }
+}
+.site-header .fix-header .container .burguer.active span, .site-header .fix-header .container .burguer:hover span {
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.site-header .fix-header .container .burguer.active span.span1, .site-header .fix-header .container .burguer:hover span.span1 {
+  -webkit-transform: rotate(45deg) translate(10px, 10px);
+          transform: rotate(45deg) translate(10px, 10px);
+}
+.site-header .fix-header .container .burguer.active span.span2, .site-header .fix-header .container .burguer:hover span.span2 {
+  -webkit-transform: rotate(-45deg) translate(-7px, 7px);
+          transform: rotate(-45deg) translate(-7px, 7px);
+}
+.site-header .fix-header .container .burguer span {
+  width: 100%;
+  height: 3px;
+  display: block;
+  background-color: #16273C;
+}
+.site-header .fix-header .container .burguer span:first-child {
+  -webkit-transform: translate(0px, 9px);
+          transform: translate(0px, 9px);
+}
+.site-header .fix-header .container .burguer span:last-child {
+  -webkit-transform: translate(0px, 15px);
+          transform: translate(0px, 15px);
+}
+.site-header.scrolled .fix-header {
+  background-color: #16273C;
+}
+.site-header.scrolled .fix-header .container {
+  min-height: 50px;
+}
+.site-header.scrolled .fix-header .container .site-logo img {
+  max-height: 30px;
+}
+.site-header.scrolled .fix-header .container .site-logo .logo-default {
+  display: none;
+}
+.site-header.scrolled .fix-header .container .site-logo .logo-white {
+  display: block;
+}
+.site-header.scrolled .fix-header .container .main-navigation ul li a {
+  color: #fff;
+}
+.site-header.scrolled .fix-header .container .agenda-boton a {
+  border: 1px solid white;
+  padding: 8px 15px;
+}
+.site-header.scrolled .fix-header .container .burguer {
+  cursor: pointer;
+  top: 20px;
+  right: 20px;
+  width: 30px;
+  height: 30px;
+}
+@media screen and (min-width: 900px) {
+  .site-header.scrolled .fix-header .container .burguer {
+    display: none;
+  }
+}
+.site-header.scrolled .fix-header .container .burguer.active span, .site-header.scrolled .fix-header .container .burguer:hover span {
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.site-header.scrolled .fix-header .container .burguer.active span.span1, .site-header.scrolled .fix-header .container .burguer:hover span.span1 {
+  -webkit-transform: rotate(45deg) translate(10px, 10px);
+          transform: rotate(45deg) translate(10px, 10px);
+}
+.site-header.scrolled .fix-header .container .burguer.active span.span2, .site-header.scrolled .fix-header .container .burguer:hover span.span2 {
+  -webkit-transform: rotate(-45deg) translate(-7px, 7px);
+          transform: rotate(-45deg) translate(-7px, 7px);
+}
+.site-header.scrolled .fix-header .container .burguer span {
+  width: 100%;
+  height: 3px;
+  display: block;
+  background-color: #16273C;
+}
+.site-header.scrolled .fix-header .container .burguer span:first-child {
+  -webkit-transform: translate(0px, 9px);
+          transform: translate(0px, 9px);
+}
+.site-header.scrolled .fix-header .container .burguer span:last-child {
+  -webkit-transform: translate(0px, 15px);
+          transform: translate(0px, 15px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-footer {
+  background-color: #16273C;
+  color: #fff;
+  padding: 20px 80px;
+  text-align: center;
+}
+@media screen and (max-width: 1024px) {
+  .site-footer {
+    padding: 10px 20px;
+  }
+}
+.site-footer .footer-widgets {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+@media screen and (max-width: 899px) {
+  .site-footer .footer-widgets {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+.site-footer .footer-widgets .footer-column {
+  width: 100%;
+}
+.site-footer .footer-widgets .footer-column h3 {
+  padding-bottom: 10px;
+}
+.site-footer .footer-widgets .footer-column ul {
+  margin: 0;
+  padding: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.site-footer .footer-widgets .footer-column ul li {
+  list-style: none;
+  margin: 10px;
+  text-align: left;
+}
+.site-footer .footer-widgets .footer-column ul li a {
+  color: #fff;
+  text-decoration: none;
+  text-align: left;
+}
+.site-footer .footer-widgets .footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+body {
+  font-family: "Public Sans";
+  margin: 0;
+  padding: 0;
+}
+
+.hero-banner {
+  height: 100vh;
+  background-color: #16273C;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.hero-banner .container {
+  color: white;
+}
+.hero-banner .container h1 {
+  font-family: "MAZEGIN", sans-serif;
+}
+
+/**
+h1, h2, h3, h4, .kb-button, input[type="submit"], .wp-block-button__link {
+  font-family: $magezin, sans-serif;
+}*/
+form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: 20px;
+}
+form p {
+  color: #fff;
+}
+form label {
+  color: #fff;
+}
+form label input {
+  border: 1px solid #16273C;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+form input[type=submit] {
+  background: #495867;
+  color: #fff;
+  border: 1px solid white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "MAZEGIN", sans-serif, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  -webkit-transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease;
+  font-size: 18px;
+}
+form input[type=submit]:hover {
+  background-color: #16273C, 10%;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  /* CAMBIADO de right: 20px */
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.whatsapp-float img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  -webkit-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+}
+
+.whatsapp-float:hover img {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+
+form input[type=text],
+form input[type=email],
+form input[type=tel],
+form select,
+form textarea {
+  background: white;
+  width: 100%;
+  border-radius: 5px;
+  max-height: 100px;
+  border: none;
+}
+
+input[type=submit] {
+  background: #16273c;
+}
+
+input[type=submit]:hover {
+  background: #eaeaea;
+  color: #16273c;
+}
+
+form input:active,
+form input:focus {
+  background: white;
+}

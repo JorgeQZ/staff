@@ -1,0 +1,217 @@
+.site-header {
+    position: relative;
+    width: 100%;
+
+    .fix-header {
+        position: fixed;
+
+        width: 100%;
+        z-index: 100;
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            flex-direction: row;
+            color: $azul;
+            min-height: 85px;
+            z-index: 10;
+            box-sizing: border-box;
+            width: 100%;
+            transition: all 300ms;
+            @media screen and (max-width: 1024px) {
+                padding: 10px 20px;
+            }
+            .site-logo {
+                img {
+                    max-height: 50px;
+                    width: auto;
+                    transition: all 300ms;
+                }
+                .logo-default {
+                    display: none;
+                }
+                .logo-white {
+                    display: block;
+                }
+            }
+            .main-navigation {
+                margin-left: auto;
+                @media screen and (max-width: 899px) {
+                    //display: none;
+                    position: absolute;
+                    top: calc(100% + 2px);
+                    left: 0;
+                    width: 100%;
+                    height: auto;
+                    background-color: #fff;
+                    display: flex;
+                    flex-direction: column;
+                    flex-wrap: wrap;
+                    ul {
+                        flex-direction: column;
+                        padding: 30px;
+                        li {
+                            padding: 10px;
+                            a {
+                                color: $azul;
+                            }
+                        }
+                    }
+                }
+                ul {
+                    list-style: none;
+                    margin: 0;
+                    padding: 0;
+                    display: flex;
+                    li {
+                        padding: 5px;
+                        margin: 0 5px;
+                        a {
+                            color: white;
+                            text-decoration: none;
+                            font-weight: 500;
+                            font-size: 14px;
+                            font-weight: 600;
+                            &:hover {
+                                text-decoration: underline;
+                            }
+                        }
+                    }
+                }
+            }
+            .agenda-boton {
+                //margin-left: auto;
+                text-align: center;
+                width: 100%;
+                max-width: 200px;
+                a {
+                    background: $azul;
+                    text-decoration: none;
+                    border-radius: 15px;
+                    text-transform: capitalize;
+
+
+                    transition: all 0.3s ease;
+                    width: 100%;
+                    color: #fff;
+                    padding: 15px 20px;
+                    font-size: 14px;
+                    font-weight: 600;
+
+                    &:hover {
+                        background-color: lighten(#16273C, 10%);
+                        color: #fff;
+                    }
+                }
+            }
+            .burguer {
+                @media screen and (min-width: 900px) {
+                    display: none;
+                }
+                cursor: pointer;
+                top: 20px;
+                right: 20px;
+                width: 30px;
+                height: 30px;
+                &.active,
+                &:hover {
+                    span {
+                        transition: all 0.3s ease;
+                        &.span1 {
+                            transform: rotate(45deg) translate(10px, 10px);
+                        }
+                        &.span2 {
+                            transform: rotate(-45deg) translate(-7px, 7px);
+                        }
+                    }
+                }
+                span {
+                    width: 100%;
+                    height: 3px;
+                    display: block;
+                    background-color: $azul;
+                    &:first-child {
+                        transform: translate(0px, 9px);
+                    }
+                    &:last-child {
+                        transform: translate(0px, 15px);
+                    }
+                }
+            }
+        }
+    }
+    &.scrolled {
+        .fix-header {
+            background-color: $azul;
+            .container {
+                min-height: 50px;
+                .site-logo {
+                    img {
+                        max-height: 30px;
+                    }
+                    .logo-default {
+                        display: none;
+                    }
+                    .logo-white {
+                        display: block;
+                    }
+                }
+                .main-navigation {
+                    ul {
+                        li {
+                            a {
+                                color: #fff;
+                            }
+                        }
+                    }
+                }
+                .agenda-boton {
+                    //margin-left: auto;
+                    a {
+                        border: 1px solid white;
+                        padding: 8px 15px;
+                    }
+                }
+                .burguer {
+                    @media screen and (min-width: 900px) {
+                        display: none;
+                    }
+                    cursor: pointer;
+                    top: 20px;
+                    right: 20px;
+                    width: 30px;
+                    height: 30px;
+                    &.active,
+                    &:hover {
+                        span {
+                            transition: all 0.3s ease;
+                            &.span1 {
+                                transform: rotate(45deg) translate(10px, 10px);
+                            }
+                            &.span2 {
+                                transform: rotate(-45deg) translate(-7px, 7px);
+                            }
+                        }
+                    }
+                    span {
+                        width: 100%;
+                        height: 3px;
+                        display: block;
+                        background-color: $azul;
+                        &:first-child {
+                            transform: translate(0px, 9px);
+                        }
+                        &:last-child {
+                            transform: translate(0px, 15px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}

@@ -1,0 +1,380 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "MAZEGIN";
+  src: url("../fonts/MAZEGINRegular.eot");
+  src: url("../fonts/MAZEGINRegular.eot?#iefix") format("embedded-opentype"), url("../fonts/MAZEGINRegular.woff2") format("woff2"), url("../fonts/MAZEGINRegular.woff") format("woff"), url("../fonts/MAZEGINRegular.ttf") format("truetype"), url("../fonts/MAZEGINRegular.svg#MAZEGINRegular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/** FONT Public SANs*/
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-BoldItalic.eot");
+  src: url("../fonts/PublicSans-BoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-BoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-BoldItalic.woff") format("woff"), url("../fonts/PublicSans-BoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-BoldItalic.svg#PublicSans-BoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-BlackItalic.eot");
+  src: url("../fonts/PublicSans-BlackItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-BlackItalic.woff2") format("woff2"), url("../fonts/PublicSans-BlackItalic.woff") format("woff"), url("../fonts/PublicSans-BlackItalic.ttf") format("truetype"), url("../fonts/PublicSans-BlackItalic.svg#PublicSans-BlackItalic") format("svg");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Bold.eot");
+  src: url("../fonts/PublicSans-Bold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Bold.woff2") format("woff2"), url("../fonts/PublicSans-Bold.woff") format("woff"), url("../fonts/PublicSans-Bold.ttf") format("truetype"), url("../fonts/PublicSans-Bold.svg#PublicSans-Bold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Black.eot");
+  src: url("../fonts/PublicSans-Black.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Black.woff2") format("woff2"), url("../fonts/PublicSans-Black.woff") format("woff"), url("../fonts/PublicSans-Black.ttf") format("truetype"), url("../fonts/PublicSans-Black.svg#PublicSans-Black") format("svg");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Thin.eot");
+  src: url("../fonts/PublicSans-Thin.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Thin.woff2") format("woff2"), url("../fonts/PublicSans-Thin.woff") format("woff"), url("../fonts/PublicSans-Thin.ttf") format("truetype"), url("../fonts/PublicSans-Thin.svg#PublicSans-Thin") format("svg");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ThinItalic.eot");
+  src: url("../fonts/PublicSans-ThinItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ThinItalic.woff2") format("woff2"), url("../fonts/PublicSans-ThinItalic.woff") format("woff"), url("../fonts/PublicSans-ThinItalic.ttf") format("truetype"), url("../fonts/PublicSans-ThinItalic.svg#PublicSans-ThinItalic") format("svg");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Regular.eot");
+  src: url("../fonts/PublicSans-Regular.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Regular.woff2") format("woff2"), url("../fonts/PublicSans-Regular.woff") format("woff"), url("../fonts/PublicSans-Regular.ttf") format("truetype"), url("../fonts/PublicSans-Regular.svg#PublicSans-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Italic.eot");
+  src: url("../fonts/PublicSans-Italic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Italic.woff2") format("woff2"), url("../fonts/PublicSans-Italic.woff") format("woff"), url("../fonts/PublicSans-Italic.ttf") format("truetype"), url("../fonts/PublicSans-Italic.svg#PublicSans-Italic") format("svg");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraBoldItalic.eot");
+  src: url("../fonts/PublicSans-ExtraBoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraBoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-ExtraBoldItalic.woff") format("woff"), url("../fonts/PublicSans-ExtraBoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-ExtraBoldItalic.svg#PublicSans-ExtraBoldItalic") format("svg");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraLight.eot");
+  src: url("../fonts/PublicSans-ExtraLight.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraLight.woff2") format("woff2"), url("../fonts/PublicSans-ExtraLight.woff") format("woff"), url("../fonts/PublicSans-ExtraLight.ttf") format("truetype"), url("../fonts/PublicSans-ExtraLight.svg#PublicSans-ExtraLight") format("svg");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-MediumItalic.eot");
+  src: url("../fonts/PublicSans-MediumItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-MediumItalic.woff2") format("woff2"), url("../fonts/PublicSans-MediumItalic.woff") format("woff"), url("../fonts/PublicSans-MediumItalic.ttf") format("truetype"), url("../fonts/PublicSans-MediumItalic.svg#PublicSans-MediumItalic") format("svg");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-LightItalic.eot");
+  src: url("../fonts/PublicSans-LightItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-LightItalic.woff2") format("woff2"), url("../fonts/PublicSans-LightItalic.woff") format("woff"), url("../fonts/PublicSans-LightItalic.ttf") format("truetype"), url("../fonts/PublicSans-LightItalic.svg#PublicSans-LightItalic") format("svg");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Light.eot");
+  src: url("../fonts/PublicSans-Light.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Light.woff2") format("woff2"), url("../fonts/PublicSans-Light.woff") format("woff"), url("../fonts/PublicSans-Light.ttf") format("truetype"), url("../fonts/PublicSans-Light.svg#PublicSans-Light") format("svg");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraBold.eot");
+  src: url("../fonts/PublicSans-ExtraBold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraBold.woff2") format("woff2"), url("../fonts/PublicSans-ExtraBold.woff") format("woff"), url("../fonts/PublicSans-ExtraBold.ttf") format("truetype"), url("../fonts/PublicSans-ExtraBold.svg#PublicSans-ExtraBold") format("svg");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-SemiBold.eot");
+  src: url("../fonts/PublicSans-SemiBold.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-SemiBold.woff2") format("woff2"), url("../fonts/PublicSans-SemiBold.woff") format("woff"), url("../fonts/PublicSans-SemiBold.ttf") format("truetype"), url("../fonts/PublicSans-SemiBold.svg#PublicSans-SemiBold") format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-Medium.eot");
+  src: url("../fonts/PublicSans-Medium.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-Medium.woff2") format("woff2"), url("../fonts/PublicSans-Medium.woff") format("woff"), url("../fonts/PublicSans-Medium.ttf") format("truetype"), url("../fonts/PublicSans-Medium.svg#PublicSans-Medium") format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-SemiBoldItalic.eot");
+  src: url("../fonts/PublicSans-SemiBoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-SemiBoldItalic.woff2") format("woff2"), url("../fonts/PublicSans-SemiBoldItalic.woff") format("woff"), url("../fonts/PublicSans-SemiBoldItalic.ttf") format("truetype"), url("../fonts/PublicSans-SemiBoldItalic.svg#PublicSans-SemiBoldItalic") format("svg");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../fonts/PublicSans-ExtraLightItalic.eot");
+  src: url("../fonts/PublicSans-ExtraLightItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/PublicSans-ExtraLightItalic.woff2") format("woff2"), url("../fonts/PublicSans-ExtraLightItalic.woff") format("woff"), url("../fonts/PublicSans-ExtraLightItalic.ttf") format("truetype"), url("../fonts/PublicSans-ExtraLightItalic.svg#PublicSans-ExtraLightItalic") format("svg");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  --brand: #16273C;
+  /* azul profundo (principal) */
+  --muted: #495867;
+  /* gris oscuro (secundario) */
+  --paper: #FFFFFF;
+  /* blanco */
+  --bg: #EAEAEA;
+  /* gris claro de fondo */
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba($azul, .08);
+}
+
+@-webkit-keyframes fade {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(6px);
+            transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: none;
+            transform: none;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(6px);
+            transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: none;
+            transform: none;
+  }
+}
+.tabs {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  margin: 20px 0;
+}
+.tabs .tab {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border: none;
+  background-color: none;
+  padding: 10px;
+  margin-right: 10px;
+  color: #16273C;
+  font-weight: 700px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  -webkit-transition: background 0.2s ease, -webkit-transform 0.06s ease;
+  transition: background 0.2s ease, -webkit-transform 0.06s ease;
+  transition: transform 0.06s ease, background 0.2s ease;
+  transition: transform 0.06s ease, background 0.2s ease, -webkit-transform 0.06s ease;
+}
+.tabs .tab:hover {
+  background-color: #16273C;
+  color: white;
+}
+.tabs .tab[aria-selected=true] {
+  background: #16273C;
+  -webkit-box-shadow: var(--shadow);
+          box-shadow: var(--shadow);
+  color: white;
+}
+
+.panel {
+  display: none;
+  -webkit-animation: fade 0.25s ease;
+          animation: fade 0.25s ease;
+}
+.panel.active {
+  display: block;
+}
+.panel .grid {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 720px) {
+  .panel .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1040px) {
+  .panel .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.panel .grid .card {
+  background: var(--paper);
+  border-radius: var(--radius);
+  -webkit-box-shadow: var(--shadow);
+          box-shadow: var(--shadow);
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid rgba(22, 39, 60, 0.3);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 0.75rem;
+}
+.panel .grid .card .badge {
+  display: inline;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(22, 39, 60, 0.06);
+  border: 1px solid rgba(22, 39, 60, 0.1);
+  padding: 10px 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 15px;
+}
+.panel .grid .card h3 {
+  margin: 10px 0;
+  color: #16273C;
+}
+.panel .grid .card .desc {
+  margin: 0;
+}
+.panel .grid .card details {
+  margin-top: 0.25rem;
+  border-top: 1px dashed rgba(22, 39, 60, 0.4);
+  padding-top: 0.5rem;
+}
+.panel .grid .card details[open] summary:before {
+  -webkit-transform: rotate(270deg);
+          transform: rotate(270deg);
+}
+.panel .grid .card details summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-left: 1.25rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+.panel .grid .card details summary::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: 0;
+  -webkit-transform: rotate(90deg);
+          transform: rotate(90deg);
+  opacity: 0.8;
+  -webkit-transition: -webkit-transform 0.2s ease;
+  transition: -webkit-transform 0.2s ease;
+  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, -webkit-transform 0.2s ease;
+}
+.panel .grid .card details ul.check {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+.panel .grid .card details ul.check li {
+  position: relative;
+  padding-left: 1.25rem;
+  color: var(--muted);
+  margin: 0.3rem 0;
+}
+.panel .grid .card details ul.check li:before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.cta-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin: 2rem 0 0;
+  margin-bottom: 20px;
+}
+.cta-wrap .cta {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  background: var(--brand);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  -webkit-transition: background 0.2s ease, -webkit-transform 0.06s ease;
+  transition: background 0.2s ease, -webkit-transform 0.06s ease;
+  transition: transform 0.06s ease, background 0.2s ease;
+  transition: transform 0.06s ease, background 0.2s ease, -webkit-transform 0.06s ease;
+}
+.cta-wrap .cta:hover {
+  background-color: #16273C;
+}
+
+.subtle {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0.25rem 0 0;
+}
+
+.help {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}

@@ -1,0 +1,119 @@
+@import "var";
+@import "fonts";
+@import "header";
+@import "footer";
+
+// SCSS principal del tema CGRYA
+body {
+  font-family: $publicSans ;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-banner {
+  height: 100vh;
+  background-color: $azul;
+  display: flex;
+  align-items: center;
+
+  .container {
+    color: white;
+
+    h1 {
+      font-family: $magezin;
+    }
+  }
+}
+
+/**
+h1, h2, h3, h4, .kb-button, input[type="submit"], .wp-block-button__link {
+  font-family: $magezin, sans-serif;
+}*/
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+
+  p {
+    color: #fff;
+  }
+
+  label {
+    color: #fff;
+
+    input {
+      border: 1px solid $azul;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+  }
+
+  input[type="submit"] {
+    background: #495867;
+    color: #fff;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: $magezin, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+
+    &:hover {
+      background-color: $azul, 10%;
+    }
+  }
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  /* CAMBIADO de right: 20px */
+  z-index: 9999;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.whatsapp-float img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover img {
+  transform: scale(1.1);
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+  background: white;
+  width: 100%;
+  border-radius: 5px;
+  max-height: 100px;
+  border: none;
+}
+
+input[type="submit"] {
+  background: #16273c;
+}
+
+input[type="submit"]:hover {
+  background: #eaeaea;
+  color: #16273c;
+}
+
+form input:active,
+form input:focus {
+  background: white;
+}
