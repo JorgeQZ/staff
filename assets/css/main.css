@@ -196,6 +196,11 @@
   -webkit-transition: all 300ms;
   transition: all 300ms;
 }
+@media screen and (max-width: 899px) {
+  .site-header .fix-header .container .site-logo img {
+    max-height: 30px;
+  }
+}
 .site-header .fix-header .container .site-logo .logo-default {
   display: none;
 }
@@ -207,34 +212,26 @@
 }
 @media screen and (max-width: 899px) {
   .site-header .fix-header .container .main-navigation {
+    display: none;
     position: absolute;
     top: calc(100% + 2px);
     left: 0;
     width: 100%;
     height: auto;
     background-color: #fff;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
         -ms-flex-direction: column;
             flex-direction: column;
     -ms-flex-wrap: wrap;
         flex-wrap: wrap;
+    -webkit-box-shadow: 0 3px 8px rgba(22, 39, 60, 0.3);
+            box-shadow: 0 3px 8px rgba(22, 39, 60, 0.3);
   }
-  .site-header .fix-header .container .main-navigation ul {
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
-    padding: 30px;
-  }
-  .site-header .fix-header .container .main-navigation ul li {
-    padding: 10px;
-  }
-  .site-header .fix-header .container .main-navigation ul li a {
-    color: #16273C;
+  .site-header .fix-header .container .main-navigation.active {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
   }
 }
 .site-header .fix-header .container .main-navigation ul {
@@ -245,9 +242,25 @@
   display: -ms-flexbox;
   display: flex;
 }
+@media screen and (max-width: 899px) {
+  .site-header .fix-header .container .main-navigation ul {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    padding: 0px 10px;
+  }
+}
 .site-header .fix-header .container .main-navigation ul li {
   padding: 5px;
-  margin: 0 5px;
+  margin: 5px 0;
+}
+@media screen and (max-width: 899px) {
+  .site-header .fix-header .container .main-navigation ul li {
+    margin: 10px 0;
+    padding: 10px;
+    border-bottom: 1px solid #16273C;
+  }
 }
 .site-header .fix-header .container .main-navigation ul li a {
   color: white;
@@ -258,6 +271,11 @@
 }
 .site-header .fix-header .container .main-navigation ul li a:hover {
   text-decoration: underline;
+}
+@media screen and (max-width: 899px) {
+  .site-header .fix-header .container .main-navigation ul li a {
+    color: #16273C;
+  }
 }
 .site-header .fix-header .container .agenda-boton {
   text-align: center;
@@ -276,12 +294,13 @@
   padding: 15px 20px;
   font-size: 14px;
   font-weight: 600;
+  border: 1px solid white;
 }
 .site-header .fix-header .container .agenda-boton a:hover {
   background-color: rgb(35.6829268293, 63.256097561, 97.3170731707);
   color: #fff;
 }
-.site-header .fix-header .container .burguer {
+.site-header .fix-header .container .burger {
   cursor: pointer;
   top: 20px;
   right: 20px;
@@ -289,33 +308,33 @@
   height: 30px;
 }
 @media screen and (min-width: 900px) {
-  .site-header .fix-header .container .burguer {
+  .site-header .fix-header .container .burger {
     display: none;
   }
 }
-.site-header .fix-header .container .burguer.active span, .site-header .fix-header .container .burguer:hover span {
+.site-header .fix-header .container .burger.active span {
   -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
 }
-.site-header .fix-header .container .burguer.active span.span1, .site-header .fix-header .container .burguer:hover span.span1 {
+.site-header .fix-header .container .burger.active span.span1 {
   -webkit-transform: rotate(45deg) translate(10px, 10px);
           transform: rotate(45deg) translate(10px, 10px);
 }
-.site-header .fix-header .container .burguer.active span.span2, .site-header .fix-header .container .burguer:hover span.span2 {
+.site-header .fix-header .container .burger.active span.span2 {
   -webkit-transform: rotate(-45deg) translate(-7px, 7px);
           transform: rotate(-45deg) translate(-7px, 7px);
 }
-.site-header .fix-header .container .burguer span {
+.site-header .fix-header .container .burger span {
   width: 100%;
   height: 3px;
   display: block;
-  background-color: #16273C;
+  background-color: #fff;
 }
-.site-header .fix-header .container .burguer span:first-child {
+.site-header .fix-header .container .burger span:first-child {
   -webkit-transform: translate(0px, 9px);
           transform: translate(0px, 9px);
 }
-.site-header .fix-header .container .burguer span:last-child {
+.site-header .fix-header .container .burger span:last-child {
   -webkit-transform: translate(0px, 15px);
           transform: translate(0px, 15px);
 }
@@ -334,14 +353,11 @@
 .site-header.scrolled .fix-header .container .site-logo .logo-white {
   display: block;
 }
-.site-header.scrolled .fix-header .container .main-navigation ul li a {
-  color: #fff;
-}
 .site-header.scrolled .fix-header .container .agenda-boton a {
   border: 1px solid white;
   padding: 8px 15px;
 }
-.site-header.scrolled .fix-header .container .burguer {
+.site-header.scrolled .fix-header .container .burger {
   cursor: pointer;
   top: 20px;
   right: 20px;
@@ -349,33 +365,32 @@
   height: 30px;
 }
 @media screen and (min-width: 900px) {
-  .site-header.scrolled .fix-header .container .burguer {
+  .site-header.scrolled .fix-header .container .burger {
     display: none;
   }
 }
-.site-header.scrolled .fix-header .container .burguer.active span, .site-header.scrolled .fix-header .container .burguer:hover span {
+.site-header.scrolled .fix-header .container .burger.active span, .site-header.scrolled .fix-header .container .burger:hover span {
   -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
 }
-.site-header.scrolled .fix-header .container .burguer.active span.span1, .site-header.scrolled .fix-header .container .burguer:hover span.span1 {
+.site-header.scrolled .fix-header .container .burger.active span.span1, .site-header.scrolled .fix-header .container .burger:hover span.span1 {
   -webkit-transform: rotate(45deg) translate(10px, 10px);
           transform: rotate(45deg) translate(10px, 10px);
 }
-.site-header.scrolled .fix-header .container .burguer.active span.span2, .site-header.scrolled .fix-header .container .burguer:hover span.span2 {
+.site-header.scrolled .fix-header .container .burger.active span.span2, .site-header.scrolled .fix-header .container .burger:hover span.span2 {
   -webkit-transform: rotate(-45deg) translate(-7px, 7px);
           transform: rotate(-45deg) translate(-7px, 7px);
 }
-.site-header.scrolled .fix-header .container .burguer span {
+.site-header.scrolled .fix-header .container .burger span {
   width: 100%;
   height: 3px;
   display: block;
-  background-color: #16273C;
 }
-.site-header.scrolled .fix-header .container .burguer span:first-child {
+.site-header.scrolled .fix-header .container .burger span:first-child {
   -webkit-transform: translate(0px, 9px);
           transform: translate(0px, 9px);
 }
-.site-header.scrolled .fix-header .container .burguer span:last-child {
+.site-header.scrolled .fix-header .container .burger span:last-child {
   -webkit-transform: translate(0px, 15px);
           transform: translate(0px, 15px);
 }

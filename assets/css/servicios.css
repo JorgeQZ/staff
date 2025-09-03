@@ -236,6 +236,11 @@
   -webkit-animation: fade 0.25s ease;
           animation: fade 0.25s ease;
 }
+@media screen and (max-width: 1024px) {
+  .panel {
+    padding: 10px;
+  }
+}
 .panel.active {
   display: block;
 }

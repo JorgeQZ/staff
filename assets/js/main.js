@@ -1,7 +1,6 @@
 // JS principal del tema CGRYA
 document.addEventListener('DOMContentLoaded', function () {
-    // Código JS aquí7
-console.log('something');
+
 
     const header = document.getElementById('siteHeader');
     if (!header) return;
@@ -20,4 +19,18 @@ console.log('something');
 
     window.addEventListener('scroll', toggleHeaderClass, { passive: true });
 
+    const burger = document.querySelector(".burger");
+    const nav = document.querySelector(".main-navigation");
+            console.log(burger);
+            console.log(nav);
+
+
+    if (burger && nav) {
+        burger.addEventListener("click", function () {
+            console.log('jj');
+
+            nav.classList.toggle("active");
+            burger.classList.toggle("active"); // opcional, por si quieres animar el ícono
+        });
+    }
 });

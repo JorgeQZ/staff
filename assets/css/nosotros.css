@@ -1,16 +1,4 @@
 @charset "UTF-8";
-#nosotros {
-  --brand: #16273C;
-  --muted: #495867;
-  --bg: #EAEAEA;
-  --paper: #FFFFFF;
-  --radius: 14px;
-  --shadow: 0 6px 18px rgba(0, 0, 0, .08);
-  background: var(--bg);
-  color: var(--brand);
-  font-family: Arial, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-}
-
 #nosotros .wrap {
   max-width: 1200px;
   margin: 0 auto;
@@ -42,7 +30,7 @@
 
 @media (min-width: 720px) {
   #nosotros .grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 @media (min-width: 1040px) {
