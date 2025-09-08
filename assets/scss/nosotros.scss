@@ -1,3 +1,18 @@
+@import "var";
+@import "fonts";
+
+:root {
+    --brand: #16273C;
+    /* azul profundo (principal) */
+    --muted: #495867;
+    /* gris oscuro (secundario) */
+    --paper: #FFFFFF;
+    /* blanco */
+    --bg: #EAEAEA;
+    /* gris claro de fondo */
+    --radius: 14px;
+    --shadow: 0 6px 18px rgba($azul, .08);
+}
 
     #nosotros .wrap {
         max-width: 1200px;
@@ -42,10 +57,14 @@
 
     #nosotros .card {
         background: var(--paper);
-        border: 1px solid rgba(22, 39, 60, .08);
-        box-shadow: var(--shadow);
-        border-radius: var(--radius);
-        padding: 22px;
+            border-radius: var(--radius);
+            box-shadow: 0px 0px 22px 0px rgba(22, 39, 60, 0.5);
+            padding: 1.25rem 1.25rem 1rem;
+            border: 1px solid rgba($azul, .3);
+            display: flex;
+            flex-direction: column;
+            gap: .75rem;
+
     }
 
     #nosotros .card h3 {
